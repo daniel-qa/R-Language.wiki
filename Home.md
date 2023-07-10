@@ -1,3 +1,9 @@
+* 遠端執行 R 程式
+
+```
+ssh -p 7222  rstudio@192.168.0.212  "Rscript /myscripts/test.r"
+```
+
 * R 執行
 進入命令列
 
